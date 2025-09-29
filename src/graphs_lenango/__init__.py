@@ -1,5 +1,5 @@
-from .sp import dijskstra
+from .sp import dijkstra
 from .heapq import heappush, heappop, heapify
 
 __version__ = "0.1.0"
-__all__ = ["dijskstra", "heappush", "heappop", "heapify"]
+__all__ = ["dijkstra", "heappush", "heappop", "heapify"]

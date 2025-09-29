@@ -1,18 +1,20 @@
 [build-system]
-requires = [setuptools>=45", "wheel"]
-build-backend = setuptools.build_meta"
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "graphs_lenango"
 version = "0.1.0"
-authors = [{name="Lena Ngo, email = "nngo8@msudenver.edu},]
+authors = [
+    { name="Lena Ngo", email = "nngo8@msudenver.edu"}
+]
 description = "This python library implement Dijkstra's shortest path algorithm and other graphs"
 readme = "README.md"
-requires-pyton = ">=3.7"
+requires-python = ">=3.7"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
-    "Operating System :: OS Independent,
+    "Operating System :: OS Independent",
 ]
 
 [project.urls]
